@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "143179821603",
+    "project_id": "unlabelled-f6af0",
+    "storage_bucket": "unlabelled-f6af0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:143179821603:android:43fa147b783eb6da58f796",
+        "android_client_info": {
+          "package_name": "com.unlabelled.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSEAzestnW9rp8UCjtBB7h1hjcQSTOhpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
